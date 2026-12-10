@@ -1,0 +1,8 @@
+services:
+  r6s_random_pick_bot:
+    build: .
+    environment:
+      - TZ=Asia/Tokyo
+    env_file:
+      - .env
+      

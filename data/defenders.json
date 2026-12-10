@@ -1,0 +1,197 @@
+[
+    {
+        "name": "Noor",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/1STehR7C0Oqrcg3Vq4kCHK/4b3f6af650dad93057129de3866a73ac/r6s-operator-noor.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/6DHgKOCoB9bcrQJiOjvQad/8b60ed79e3ce1dd3a352a0d1018cc604/r6s-operators-badge-noor.png"
+    },
+    {
+        "name": "Denari",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/2tXE8ZM09IZLZNqb3xWzeC/4c96e9e2c07fe43811c6c5dcfd8256d4/r6s-operator-denari__3_.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/17XNHqqrkLQ7lYFqciEwmP/21d50fb6c296d26a47f8dd84dd19298b/r6s-operators-badge-denari.png"
+    },
+    {
+        "name": "Skopós",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/24aepg0uhygjIpm0de121o/721cf782e6c9f7434fb970ab8da9f859/r6s-operator-skopos__1_.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/k0AOat3ISkt7WMR6X4dJg/aa4596095d3861f7de24e007730e3f89/r6s-operators-badge-skopos.png"
+    },
+    {
+        "name": "Sentry",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/4D6K0a93Nwh0vXbuudP1tE/02310bdbd60ede48be879721d7ba248e/r6s-operator-sentry.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/3RhB8rT969t71r0b3iiiQo/3bf85d17ade85b4e5943712b664b6166/r6s-operators-badge-sentry.png"
+    },
+    {
+        "name": "Tubarão",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/6RHlZJniCer89285ocTyPY/103b3da47a3978f5b6fbbd77a02b53c9/r6s-operator-tubarao.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/43VtYmfmTtLwwKDGhalSCO/9673bb50e981ba2684cd649534f00de7/r6s-operators-badge-tubarao.png"
+    },
+    {
+        "name": "Fenrir",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/1rWrOkHjxowW37i5UJKcqt/a60e59c16a9b8a9583b9578853a6b15b/r6s-operator-fenrir.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/4vtvBhY56S2slW3y0eKsMp/6a0f41807549ad1aa503112d4ad05a52/r6s-operators-badge-fenrir.png"
+    },
+    {
+        "name": "Solis",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/1OfBCr46se4TbYO1ff5Ral/3f4e4e9ed19672f8e49e9b608c5b8f6b/r6s-operator-solis.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/6YOBUP5JMskklFx9nDJQ49/d9d4b0968f581597feaa0ef4ec0891f3/r6s-operators-badge-solis.png"
+    },
+    {
+        "name": "Azami",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/6vzacvORn7fh5sWFqy4glF/daadcbb2e0515129bf0cb610eccb3393/r6s-operator-azami.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/7KWTXHTk8rxLS5qtyX4Xu4/b51f8691b932fd2b83260ef3fbcd1154/r6s-operators-badge-azami.png"
+    },
+    {
+        "name": "Thorn",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/3erk7Ub0asfBDZEKsdL8j9/5019698958b0834e806d01cd7bf36286/r6s-operator-thorn.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/1pzBJsbL1vQT8is7B0Xjxz/440335c080e54ca28eba24858361a03a/r6s-operators-badge-thorn.png"
+    },
+    {
+        "name": "Thunderbird",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/2braENz5x4Ko9UZ03LsBfY/7fd1647e138fa8db8f2fac2be2867693/r6s-operator-thunderbird.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/YQfDJ42B2IKcKnb0lRaXq/0cedb53c439b0fe448be95713a836b29/r6s-operators-badge-thunderbird.png"
+    },
+    {
+        "name": "Aruni",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/xIH5tc98YOO1Juf1cRcJC/779f61650fac17e6e79e7b0f618c83e5/r6s-operator-aruni.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/5rOLCYQOh5HH0Nv6NHe38H/29681f901ff71ae5decb5ccb1b9f8a29/Y5S4_BADGE_Aruni_L.png"
+    },
+    {
+        "name": "Melusi",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/7xlDG41BwglAg68IGGhvf3/73cd220cd35d5e58dc30f0f3f551b923/r6s-operator-melusi.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/74H52a9GMql8wamIy6WqH5/9fddba49258152835da7cdac8c566663/Y5S2_BADGE_Melusi_L.png"
+    },
+    {
+        "name": "Oryx",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/3Ha2aY7zJrudEskszfFA3K/2f5d898ca145d4dd73d8ec4ece53b195/r6s-operator-oryx.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/7mLA8GY9ZKlUfDXrfo9Nek/e3dfd0759414f36866a8c80b61a67722/Y5S1_BADGE_Oryx_L.png"
+    },
+    {
+        "name": "Wamai",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/6S1qFckDJGp8NyVztOpbCE/86eaaab66472038666289cc2aefe3949/r6-operator-wamai_358316.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/1vQZ4WsAjhc6M7qNOS4ahQ/92fc4d89632fb87aec0f102d7adbfe26/Y4S4_BADGE_Wamai_L.png"
+    },
+    {
+        "name": "Goyo",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/3Hz6j8A8mmpN0zsxoQWXgC/1d29dff2a852f5fe25c5c4640dfe2d12/R6-operator-goyo.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/6AAY4FZt5piHdabOdDokE4/f7f8bd90c20b8a429c78a08684b75aca/Y4S3_BADGE_Goyo_L.png"
+    },
+    {
+        "name": "Warden",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/6IeUn3ejRrjAngxPvqqsZh/234847c2a25cbdd2cf783ef15caf9738/R6-operator-warden.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/hx1Ljf1qIWbjpgCNmfJbu/2217283b569ef316dc12b93e86649f8f/Y4S2_BADGE_Warden_L.png"
+    },
+    {
+        "name": "Mozzie",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/22Gyn0Z317IfLRGwHPBlmL/1e9e9f041403e8846824337cb53600b8/r6-operator-mozzie_343388.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/15hUu2PsypX2c1LIJFQNUT/8538c52057420dbf3995cf3117b155c5/Y4S1_BADGE_Mozzie_L.png"
+    },
+    {
+        "name": "Kaid",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/4WdfMUlABk6Pr9FjV3kV4x/42ffacc4a2cd75ff9539dcb00e1e28ee/R6-operator-kaid.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/5Qblb1ZqAqkN3Wa0Qw5qBq/05630c80672105a1195282d276e8eb05/Y3S4_BADGE_L.png"
+    },
+    {
+        "name": "Clash",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/snhm8UctuxdKTEcvnWi2K/0fb6214a5de9e3903209c329699fcfd9/r6s-operator-clash.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/7G4lGl5HPLFTTUdcZW8UOK/3901b44cf2a9423486ffd78531e42f87/Y3S3_BADGE_Clash_L.png"
+    },
+    {
+        "name": "Maestro",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/5DSFt6OEgGRcIOjC8YmdEV/e858ba7e2b695d4d792b84f2fcd95c3a/R6-operator-maestro.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/XK43imgD0tc0xrk0tgTCQ/0402cc95cbd525debafa1aab0fdd8385/Y3S2_BADGE_Maestro_L.png"
+    },
+    {
+        "name": "Alibi",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/7ufK1h05Bv9FA19SpIACoJ/b3017cfc3836340861a11fc3fe82bef2/R6-operator-alibi.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/3DgGV3hETnXiEvVFOYZrbm/55a6be47761b5cf2c7ff8aaa7991cc7f/Y3S2_BADGE_Alibi_L.png"
+    },
+    {
+        "name": "Vigil",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/bPE2opWKKK0BPVx6I1H4b/20036b4fd4603533e96f6081fcaff3b8/VIGIL-correct-Flag__1_.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/56A3hXhWZdwO623g3ejeku/a40a0582a7841abfeed723d8fbe238d3/Y2S4_BADGE_Vigil_L.png"
+    },
+    {
+        "name": "Ela",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/3cpkHAvjm3RLhEoTqs090m/35a7595eb2f2431213656d66da8a9af8/R6-operator-ela.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/7zbkJJWMCOj04DNhYDz994/d2cba213d30d7b8cf2ba8cd568c78f20/Y2S3_BADGE_Ela_L.png"
+    },
+    {
+        "name": "Lesion",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/3R9iXCdt0dpYqg6LqFojua/ba70e0f2616df82a2f89ecf2d72b4ae0/R6-operator-lesion.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/2CWYSySnPAhsOHdq2OLSjv/f9e54debcfa0c8fe76012d9097b98e6e/Y2S2_BADGE_Lesion_L.png"
+    },
+    {
+        "name": "Mira",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/6wZplm8r956WXGrSYlULTU/0f9c0a33abfd42d9102723886850b8ca/R6-operator-mira.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/u1KR6aogjLncAtaVOciTc/ba730583f9c20cad6d3ca996d366a707/Y2S1_BADGE_Mira_L.png"
+    },
+    {
+        "name": "Echo",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/2dZawp2HB63pTV3Zwgro6L/8278d19b2e9ae6b1f4ef45784a217c89/R6-operator-echo.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/3MRqAdUybJ7GR9gX4wPAI4/992938a70a4e53b91478358634e77ca7/Y1S4_BADGE_Echo_L.png"
+    },
+    {
+        "name": "Caveira",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/3BfIIo48RsMmkntTXU54g5/93826b4340e2fda49d959054b15151c0/R6-operator-caveira.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/4H1dOkcdZIKblKkAWjD390/10e57f4829eabda30f4aa1044e49893d/Y1S3_BADGE_Caveira_L.png"
+    },
+    {
+        "name": "Valkyrie",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/5q1yIrIxoddG5pds2Nq3mz/7dc46a59bbfb6959296d01469916f44c/R6-operator-valkyrie.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/44qXJmZmAwaD4w44JnPuOx/c54c8b9d3a6813ab8ce3e3f1dd4ef408/Y1S2_BADGE_Valkyrie_L.png"
+    },
+    {
+        "name": "Frost",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/4IrcYxDo6aVBQyxDOFirQE/852e6c6c0e8a46303469921efae3d6dc/R6-operator-frost.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/1OWFtfiEXleLSENciCSQQR/8fcced59c0125073e506f2dee0201015/Y1S1_BADGE_Frost_L.png"
+    },
+    {
+        "name": "Mute",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/3gItFrDP0bBZsDXPdPp8ni/4314eb876028a87ae7fb20cc3215d3f6/R6-operator-mute.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/3exeHnxH1tmUmQTequWRKa/e1b6c6f057eb24722dd7860af0276316/Y0R6_BADGE_Mute_L.png"
+    },
+    {
+        "name": "Smoke",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/5NUuXBKokP1KmAGR8Q7fqE/9628143388fc1c2f50162c1ccdf94942/R6-operator-smoke.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/6mOMxoc3t27R9Gr9wFtt6T/f5f90a6be6a6710bee686ce69df29906/Y0R6_BADGE_Smoke_L.png"
+    },
+    {
+        "name": "Castle",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/569euf91mHD0ZceUnO5tVl/d2c58485cf44e51c130373fe8007f4d0/R6-operator-castle.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/kzznLctjOsXJZAg0F2HPB/dea28fa008515d6ddaa0d2659f4dc253/Y0R6_BADGE_Castle_L.png"
+    },
+    {
+        "name": "Pulse",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/3eOrdhZhYBqcFJdD0ygcGI/ba8ce2069fd409480fc74b8a5dbf8afd/R6-operator-pulse.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/ChAeJzdmwxuvhZTrV81rK/8c16116f4c719a3df864df6639e2f52e/Y0R6_BADGE_Pulse_L.png"
+    },
+    {
+        "name": "Doc",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/7cZ1TDHehPRrgv6uJ2GIoy/325dd0fe53d26bd593a4a11b781807dc/r6s-operator-doc.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/71Nl3v0LqHyo9eXV6xTFQd/88ee5e4651176cb9f7d2caec33ad4c40/r6s-operators-badge-doc.png"
+    },
+    {
+        "name": "Rook",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/17CNRjTOFVKS1Q8Zou4ZVD/663dae86e2902f210bf2b1504904dbd0/R6-operator-rook.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/3Yk1noMd9re0RLlrXJSWtR/7a55e80593c487827293a114835dba63/Y0R6_BADGE_Rook_L.png"
+    },
+    {
+        "name": "Jäger",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/18FXPSsVVIDvyKvMi4cmnO/bac05dd81df9a8f48336babdc5030cff/R6-operator-jager.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/1cCvTmKwnnovVmpZmDyPkA/b064f5ad6b9e7398d820d9ea90ff9366/Y0R6_BADGE_Jager_L.png"
+    },
+    {
+        "name": "Bandit",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/7uF3w5MYCFA1zikIkECPi9/f03570fd8c7739361619726638561c7a/R6-operator-bandit.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/4Vasjq82J1TNjNE38J7LmV/e1725f8d9ea2b85565e40b54faac85b8/Y0R6_BADGE_Bandit_L.png"
+    },
+    {
+        "name": "Tachanka",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/3anG5CUIzp0MWB9T6tIpy9/bd81ae97ecd984afe84813384eb027d8/r6s-operator-tachanka.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/7hpI2mcmvyjC2vG6ieltLo/f217b1dc449c0514b55e471193a38c91/Y0R6_BADGE_Tachanka_L.png"
+    },
+    {
+        "name": "Kapkan",
+        "thumbnail": "https://images.ctfassets.net/p0f8o8d25gmk/4DCZD6bED0srAvUDbciDgO/f7b915b1d07854638973fbc23aa0ad9b/R6-operator-kapkan.png",
+        "icon": "https://images.ctfassets.net/p0f8o8d25gmk/797q7C5YA89eFqw4RB40ka/f9435d1b4d13d41472e22d305c961cb9/Y0R6_BADGE_Kapkan_L.png"
+    }
+]
