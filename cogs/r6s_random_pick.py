@@ -16,55 +16,77 @@ def load_operators(filename):
 attack_operators = load_operators('attackers.json')
 defence_operators = load_operators('defenders.json')
 
+async def RandomPick(bot: commands.Bot, interaction: discord.Interaction, t: str):
+    if t == "attack":
+        character = random.choice(attack_operators)
+
+        embed = discord.Embed(
+            title=character['name'],
+            color=0x9f7272,
+            description='R6S Attack Random Character Result'
+        )
+
+        embed.set_author(
+            name=interaction.user,
+            icon_url=interaction.user.avatar.url
+        )
+
+        embed.set_image(url=character['thumbnail'])
+
+        embed.set_thumbnail(url=character['icon'])
+
+        await interaction.response.send_message(embed=embed)
+
+    else:
+        character = random.choice(defence_operators)
+
+        embed = discord.Embed(
+            title=character['name'],
+            color=0x9f7272,
+            description='R6S Defence Random Character Result'
+        )
+
+        embed.set_author(
+            name=interaction.user,
+            icon_url=interaction.user.avatar.url
+        )
+
+        embed.set_image(url=character['thumbnail'])
+
+        embed.set_thumbnail(url=character['icon'])
+
+        if interaction.response.is_done():
+            await interaction.followup.send(embed=embed)
+        else:
+            await interaction.response.send_message(embed=embed)
+
+class R6SRandomPickView(discord.ui.View):
+    def __init__(self, bot: commands.Bot, *, timeout=None):
+        super().__init__(timeout=timeout)
+        self.bot = bot
+
+    @discord.ui.button(label="攻撃再ピック", style=discord.ButtonStyle.primary, custom_id=f"attack_repick")
+    async def attack_repick(self, interaction: discord.Interaction, button: discord.ui.Button):
+        await RandomPick(self.bot, interaction, "attack")
+        await interaction.edit_original_response(view=R6SRandomPickView(self.bot))
+
+    @discord.ui.button(label="防衛再ピック", style=discord.ButtonStyle.primary, custom_id=f"defence_repick")
+    async def defence_repick(self, interaction: discord.Interaction, button: discord.ui.Button):
+        await RandomPick(self.bot, interaction, "defence")
+        await interaction.edit_original_response(view=R6SRandomPickView(self.bot))
+        
 class R6SRandomPickCog(commands.Cog, name='R6SRandomPick'):
     def __init__(self, bot: commands.Bot):
         self.bot = bot
 
     @app_commands.command(name='r', description='キャラ　ランダムピック')
     @app_commands.choices(t = [
-        app_commands.Choice(name="attacker", value="attack"),
-        app_commands.Choice(name="defender", value="defence")
+        app_commands.Choice(name="攻撃", value="attack"),
+        app_commands.Choice(name="防衛", value="defence")
     ])
     async def character_random_pick(self, interaction: discord.Interaction, t: str):
-        if t == "attack":
-            character = random.choice(attack_operators)
-
-            embed = discord.Embed(
-                title='R6S Attack Random Character Result',
-                color=0x9f7272,
-                description=character['name']
-            )
-
-            embed.set_author(
-                name=self.bot.user,
-                icon_url=self.bot.user.display_avatar.url
-            )
-
-            embed.set_image(url=character['thumbnail'])
-
-            embed.set_thumbnail(url=character['icon'])
-
-            await interaction.response.send_message(embed=embed)
-
-        else:
-            character = random.choice(defence_operators)
-
-            embed = discord.Embed(
-                title='R6S Defence Random Character',
-                color=0x9f7272,
-                description='R6S Defence Random Character Result'
-            )
-
-            embed.set_author(
-                name=self.bot.user,
-                icon_url=self.bot.user.display_avatar.url
-            )
-
-            embed.set_image(url=character['thumbnail'])
-
-            embed.set_thumbnail(url=character['icon'])
-
-            await interaction.response.send_message(embed=embed)
+        await RandomPick(self.bot, interaction, t)
+        await interaction.edit_original_response(view=R6SRandomPickView(self.bot))
 
 async def setup(bot: commands.Bot):
     await bot.add_cog(R6SRandomPickCog(bot))
