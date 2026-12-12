@@ -28,7 +28,7 @@ async def RandomPick(bot: commands.Bot, interaction: discord.Interaction, t: str
 
         embed.set_author(
             name=interaction.user,
-            icon_url=interaction.user.avatar.url
+            icon_url=interaction.user.display_avatar.url
         )
 
         embed.set_image(url=character['thumbnail'])
@@ -48,7 +48,7 @@ async def RandomPick(bot: commands.Bot, interaction: discord.Interaction, t: str
 
         embed.set_author(
             name=interaction.user,
-            icon_url=interaction.user.avatar.url
+            icon_url=interaction.user.display_avatar.url
         )
 
         embed.set_image(url=character['thumbnail'])
